@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us – HollyFam Hotel</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar sticky">
+        <div class="container nav-content">
+            <a href="index.html" class="logo"><span>HollyFam</span> Hotel</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="restaurant.html">Restaurant</a></li>
+                    <li><a href="sauna.html">Sauna/VIP</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-social">
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section container">
+        <h1 class="section-title">Contact Us</h1>
+        <div class="contact-content">
+            <div class="contact-form-box">
+                <form id="contact-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" required rows="5"></textarea>
+
+                    <button type="submit" class="btn main-cta">Send Message</button>
+                    <p id="contact-msg"></p>
+                </form>
+
+                <hr>
+
+                <!-- Booking form & VIP booking quicklinks -->
+                <h3 id="booking-form">Quick Room Booking</h3>
+                <form id="booking-quick-form">
+                    <label for="r-type">Room type</label>
+                    <select id="r-type" name="r-type" required>
+                        <option value="Executive">Executive ($93)</option>
+                        <option value="Standard">Standard ($45)</option>
+                        <option value="Double">Double ($73)</option>
+                    </select>
+                    <label for="r-date">Your Date</label>
+                    <input type="date" id="r-date" name="r-date" required>
+                    <button type="submit" class="btn">Book Room</button>
+                    <p id="booking-msg"></p>
+                </form>
+
+                <h3 id="vip-booking">VIP / Sauna Booking</h3>
+                <form id="vip-booking-form">
+                    <label for="vip-date">Preferred Date</label>
+                    <input type="date" id="vip-date" name="vip-date" required>
+                    <button type="submit" class="btn">Book VIP ($50/day)</button>
+                    <p id="vip-msg"></p>
+                </form>
+            </div>
+            <!-- Contact Details & Map -->
+            <div class="contact-details">
+                <ul>
+                    <li><strong>Hotel Address:</strong> Central Ave, Metropolis, 12345</li>
+                    <li><strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></li>
+                    <li><strong>Email:</strong> <a href="mailto:info@hollyfam.com">info@hollyfam.com</a></li>
+                </ul>
+                <div class="map">
+                    <!-- Embed Google Map or static placeholder -->
+                    <iframe src="https://maps.google.com/maps?q=central%20ave%20metropolis&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container container">
+            <div>
+                <h4>HollyFam Hotel</h4>
+                <p>Luxury, Comfort, and Diversity in Every Stay.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>📞 <a href="tel:+1234567890">+1 234 567 890</a></li>
+                    <li>📧 <a href="mailto:info@hollyfam.com">info@hollyfam.com</a></li>
+                    <li>🏨 Central Ave, Metropolis, 12345</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="footer-social">
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 HollyFam Hotel. All rights reserved.
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

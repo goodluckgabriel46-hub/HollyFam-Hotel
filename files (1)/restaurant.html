@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant & Multicultural Cuisine – HollyFam Hotel</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar sticky">
+        <div class="container nav-content">
+            <a href="index.html" class="logo"><span>HollyFam</span> Hotel</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="restaurant.html" class="active">Restaurant</a></li>
+                    <li><a href="sauna.html">Sauna/VIP</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-social">
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cuisine Sections -->
+    <section class="cuisine-category container">
+        <h1 class="section-title">Multicultural Restaurant</h1>
+        <div class="cuisine-section">
+            <div class="cuisine-card">
+                <img src="images/cuisine-chinese.jpg" alt="Chinese Cuisine">
+                <div class="cuisine-info">
+                    <h2>Chinese Delight</h2>
+                    <ul class="menu-list">
+                        <li>
+                            <strong>Sweet & Sour Chicken</strong> – Crispy chicken in tangy sauce
+                        </li>
+                        <li>
+                            <strong>Vegetable Spring Rolls</strong> – Fresh, crispy, and vegetarian-friendly
+                        </li>
+                        <li>
+                            <strong>Egg Fried Rice</strong> – Authentic wok-flavored rice dish
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="cuisine-card">
+                <img src="images/cuisine-japanese.jpg" alt="Japanese Cuisine">
+                <div class="cuisine-info">
+                    <h2>Japanese</h2>
+                    <ul class="menu-list">
+                        <li>
+                            <strong>Sushi Platter</strong> – A selection of nigiri, sashimi, and maki
+                        </li>
+                        <li>
+                            <strong>Chicken Teriyaki</strong> – Grilled chicken with rich teriyaki sauce
+                        </li>
+                        <li>
+                            <strong>Miso Soup</strong> – Classic flavor with tofu and seaweed
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="cuisine-card">
+                <img src="images/cuisine-indian.jpg" alt="Indian Cuisine">
+                <div class="cuisine-info">
+                    <h2>Indian / Hindu Menu</h2>
+                    <ul class="menu-list">
+                        <li>
+                            <strong>Paneer Butter Masala</strong> – Creamy cheese curry with Indian spices
+                        </li>
+                        <li>
+                            <strong>Biryani</strong> – Fragrant spiced rice, vegetarian or chicken
+                        </li>
+                        <li>
+                            <strong>Masala Dosa</strong> – Crispy rice crepe with spiced potatoes
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="cuisine-card">
+                <img src="images/cuisine-swahili.jpg" alt="Swahili Cuisine">
+                <div class="cuisine-info">
+                    <h2>Swahili Flavors</h2>
+                    <ul class="menu-list">
+                        <li>
+                            <strong>Pilau</strong> – Spiced rice with tender meat or vegetables
+                        </li>
+                        <li>
+                            <strong>Samaki wa Kupaka</strong> – Grilled fish in coconut sauce
+                        </li>
+                        <li>
+                            <strong>Mandazi</strong> – Sweet fried bread, perfect with chai
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Reservation -->
+    <section class="restaurant-reservation container">
+        <h2 class="section-title">Reserve a Table</h2>
+        <form class="reservation-form" id="restaurant-res-form">
+            <label for="res-name">Name</label>
+            <input type="text" id="res-name" name="res-name" required>
+
+            <label for="res-email">Email</label>
+            <input type="email" id="res-email" name="res-email" required>
+
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date" name="res-date" required>
+
+            <label for="res-time">Time</label>
+            <input type="time" id="res-time" name="res-time" required>
+            
+            <label for="res-cuisine">Preferred Cuisine</label>
+            <select id="res-cuisine" name="res-cuisine">
+                <option value="">Any</option>
+                <option value="Chinese">Chinese</option>
+                <option value="Japanese">Japanese</option>
+                <option value="Indian">Indian/Hindu</option>
+                <option value="Swahili">Swahili</option>
+            </select>
+
+            <button type="submit" class="btn main-cta">Reserve Now</button>
+            <p id="restaurant-msg"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container container">
+            <div>
+                <h4>HollyFam Hotel</h4>
+                <p>Luxury, Comfort, and Diversity in Every Stay.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>📞 <a href="tel:+1234567890">+1 234 567 890</a></li>
+                    <li>📧 <a href="mailto:info@hollyfam.com">info@hollyfam.com</a></li>
+                    <li>🏨 Central Ave, Metropolis, 12345</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="footer-social">
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 HollyFam Hotel. All rights reserved.
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
